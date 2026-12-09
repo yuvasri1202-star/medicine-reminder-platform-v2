@@ -33,42 +33,13 @@ Marking a dose as Taken or Late reduces stock by one unit in this demo.
 This application is not a replacement for professional medical advice.
 Git Commands
 
-Run these commands in the VS Code terminal to upload your project to GitHub.
+git branch feature-delete task
+git switch feature-delete-task
+# add delete button in script.js
 
-1. Initialize Git
-bash
-git init
-
-2. Add project files
-bash
 git add .
-
-3. Commit changes
-bash
-git commit -m "Initial commit - Medicare frontend demo"
-
-4. Connect your GitHub repository
-
-Replace the URL with your own GitHub repository URL.
-
-bash
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
-
-5. Push the project to GitHub
-bash
-git branch -M main
-git push -u origin main
-
-Updating the Project
-
-Whenever you make changes, use:
-
-bash
-git add .
-git commit -m "Update Medicare project"
-git push
-
-Future Enhancements
+git commit -m "Added delete task feature
+git push -u origin feature-delete task
 
 The next development phase can include:
 
