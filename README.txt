@@ -38,6 +38,8 @@ git switch feature-delete-task
 # add delete button in script.js
 
 git add .
+git branch-loginpage
+git branch-checkout loginpage
 git commit -m "Added delete task feature
 git push -u origin feature-delete task
 
